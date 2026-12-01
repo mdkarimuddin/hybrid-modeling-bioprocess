@@ -17,7 +17,7 @@ This pipeline implements a **hybrid modeling approach** that:
 
 ✅ **Physics-Informed Learning**: Incorporates biological constraints (mass balance, growth kinetics) into the loss function  
 ✅ **Residual Learning**: ML component learns corrections to mechanistic predictions  
-✅ **Production-Ready**: Complete pipeline from data preprocessing to model evaluation  
+✅ **End-to-end study pipeline**: From data preprocessing to model evaluation (personal study project; see note below)  
 ✅ **Extensible**: Easy to add new features (pH, temperature, etc.) or modify model architecture  
 ✅ **Well-Documented**: Comprehensive code documentation and examples  
 
@@ -245,9 +245,9 @@ If you use this pipeline in your research, please cite:
 ```bibtex
 @software{hybrid_modeling_pipeline,
   title = {Hybrid Modeling Pipeline for Bioprocess Optimization},
-  author = {Your Name},
+  author = {Uddin, Md Karim},
   year = {2024},
-  url = {https://github.com/yourusername/hybrid-modeling-pipeline}
+  url = {https://github.com/mdkarimuddin/hybrid-modeling-bioprocess}
 }
 ```
 
